@@ -1,0 +1,124 @@
+/* DompetDapur: gaya hangat dapur keluarga, hijau daun + krem, tanpa aset luar. */
+
+:root {
+  --hijau: #2f6b4f;
+  --hijau-gelap: #1e4634;
+  --krem: #faf5ec;
+  --garis: #e2d9c8;
+  --teks: #26312b;
+  --merah: #b3402e;
+  --emas: #c9a227;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--krem);
+  color: var(--teks);
+  line-height: 1.55;
+}
+
+.kepala {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.4rem;
+  background: var(--hijau-gelap);
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.35rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.kepala nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; }
+.kepala nav a { color: #dcebe2; text-decoration: none; padding: 0.2rem 0.45rem; border-radius: 6px; }
+.kepala nav a.aktif { background: var(--hijau); color: #fff; }
+.kepala nav a:hover { text-decoration: underline; }
+
+main { max-width: 960px; margin: 0 auto; padding: 1.2rem 1.4rem 2.5rem; }
+
+h1 { font-size: 1.7rem; margin: 0.6rem 0 0.4rem; }
+h2 { font-size: 1.25rem; margin: 1.6rem 0 0.5rem; color: var(--hijau-gelap); }
+h3 { margin: 0.3rem 0; }
+
+.redup { color: #6d766f; font-size: 0.92rem; }
+.masuk { color: var(--hijau); }
+.keluar { color: var(--merah); }
+
+.kartu-baris {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+
+.kartu {
+  background: #fff;
+  border: 1px solid var(--garis);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.kartu .label { font-size: 0.85rem; color: #6d766f; }
+.kartu strong { font-size: 1.3rem; }
+
+.tabel { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
+.tabel th, .tabel td { padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--garis); text-align: left; vertical-align: middle; }
+.tabel th { background: #eef3ea; font-size: 0.9rem; }
+.tabel tr.sudah td { color: #8a938c; text-decoration: line-through; }
+.kolom-bar { min-width: 130px; }
+
+.bar { background: #e8e2d2; border-radius: 99px; height: 12px; overflow: hidden; }
+.bar-isi { height: 100%; border-radius: 99px; }
+.bar-isi.penuh { background: var(--merah) !important; }
+.bar-isi.waspada { background: var(--emas) !important; }
+
+.daftar-transaksi { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid var(--garis); border-radius: 12px; }
+.daftar-transaksi li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0.9rem; border-bottom: 1px solid var(--garis); }
+.daftar-transaksi li:last-child { border-bottom: none; }
+
+.tombol {
+  display: inline-block;
+  background: var(--hijau);
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.tombol:hover { background: var(--hijau-gelap); }
+
+.panel { background: #fff; border: 1px solid var(--garis); border-radius: 12px; padding: 1rem 1.2rem; margin-top: 1.4rem; }
+.panel form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem; margin: 0.8rem 0; }
+.panel label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.92rem; }
+.panel input, .panel select { padding: 0.5rem; border: 1px solid var(--garis); border-radius: 8px; font-size: 1rem; font-family: inherit; }
+
+.peringatan { border-left: 6px solid var(--merah); }
+.peringatan h2 { color: var(--merah); margin-top: 0.2rem; }
+
+.grid-tujuan { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.9rem; }
+.kartu-tujuan { background: #fff; border: 1px solid var(--garis); border-radius: 12px; padding: 0.9rem 1.1rem; }
+.kartu-tip { background: #fff; border-left: 5px solid var(--emas); border-radius: 8px; padding: 0.7rem 1rem; margin: 0.7rem 0; }
+.hasil-besar { font-size: 1.15rem; font-weight: bold; color: var(--hijau-gelap); }
+
+.kaki { border-top: 1px solid var(--garis); padding: 1rem 1.4rem; text-align: center; color: #6d766f; font-size: 0.9rem; }
+
+@media (max-width: 640px) {
+  main { padding: 0.9rem 0.8rem 2rem; }
+  h1 { font-size: 1.35rem; }
+  .tabel th, .tabel td { padding: 0.45rem 0.45rem; font-size: 0.9rem; }
+  .kolom-bar { min-width: 70px; }
+  .kartu strong { font-size: 1.1rem; }
+}
