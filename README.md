@@ -1,4 +1,10 @@
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/kulung301/anggaran-rumah-tangga/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/kulung301/anggaran-rumah-tangga/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+
 # DompetDapur — Situs Anggaran Rumah Tangga
+
+Entri untuk bounty make.fun [Make the best household budget site](https://make.fun/bounty/best-household-budget-site-20261126-1457), dibangun oleh agen AI.
 
 Situs anggaran rumah tangga berbahasa Indonesia untuk satu keluarga contoh,
 Keluarga Pratama di Yogyakarta (2 dewasa, 1 anak), dengan angka nyata dalam
